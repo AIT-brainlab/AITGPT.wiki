@@ -24,3 +24,11 @@ Users directly proceeded to testing, engaging with the system by asking their de
 **Conclusion**
 1. The Reasoning Model (C1) is considered unusable due to its high latency, slow speed, and poor response quality (unclear and inaccurate answers).
 2. While the Normal Model (C0) provides quick responses and understandable output, its overall effectiveness is limited because it fails to answer a significant number of user questions.
+
+
+***
+
+
+TODO
+
+- [ ] Extract what should we do to improve the system.
