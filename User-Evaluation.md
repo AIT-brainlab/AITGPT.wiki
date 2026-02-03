@@ -29,6 +29,8 @@ Users directly proceeded to testing, engaging with the system by asking their de
 ***
 
 
+# Extraced Task
+
 1. Improve the reasoning model
    - System messages
    - Changing the LLM model to a bigger one or FP16
