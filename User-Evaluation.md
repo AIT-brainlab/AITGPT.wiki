@@ -36,5 +36,8 @@ Users directly proceeded to testing, engaging with the system by asking their de
    - Changing the LLM model to a bigger one or FP16
 2. Expanding the size of RAG
 3. The chatbox interface is too small
+    - IDEA 1: Resizeable chatbox
+    - IDEA 2: Maximizeable chatbox
+    - IDEA 3: Side-by-side chatbox
 4. Having a button to pause the response generation
 5. Having the ability to edit the history of the user query
