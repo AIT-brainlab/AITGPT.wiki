@@ -29,7 +29,7 @@ Users directly proceeded to testing, engaging with the system by asking their de
 ***
 
 
-# Extraced Task
+# Extracted Task
 
 1. Improve the reasoning model
    - System messages
@@ -37,3 +37,4 @@ Users directly proceeded to testing, engaging with the system by asking their de
 2. Expanding the size of RAG
 3. The chatbox interface is too small
 4. Having a button to pause the response generation
+5. Having the ability to edit the history of the user query
