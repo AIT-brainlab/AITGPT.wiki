@@ -29,13 +29,9 @@ Users directly proceeded to testing, engaging with the system by asking their de
 ***
 
 
-TODO
-
-- [ ] Extract what should we do to improve the system
-
-
-1. Improve reasonning model
-  - System messages
-  - Changing LLM model to a bigger one or FP16
-
-2. Chatbox interface is too small
+1. Improve the reasoning model
+   - System messages
+   - Changing the LLM model to a bigger one or FP16
+2. Expanding the size of RAG
+3. The chatbox interface is too small
+4. Having a button to pause the response generation
